@@ -1,0 +1,12 @@
+# Six-notebook conventional SEP-PRISM workflow.
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+joblib
+numba
+imbalanced-learn
+aeon
+jupyter
+ipykernel

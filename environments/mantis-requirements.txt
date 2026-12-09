@@ -1,0 +1,10 @@
+# Frozen Mantis encoder + Ridge experiments. Install a CUDA-compatible
+# PyTorch build appropriate for the target machine before installing this file.
+torch
+mantis-tsfm==1.1.0
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+huggingface-hub

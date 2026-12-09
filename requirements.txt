@@ -1,0 +1,12 @@
+# Core environment for the six-notebook conventional-model workflow.
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+joblib
+numba
+imbalanced-learn
+aeon
+jupyter
+ipykernel

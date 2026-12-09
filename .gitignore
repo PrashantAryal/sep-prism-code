@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+# Data, model bundles, predictions, and generated figures are not source code.
+results/
+models/
+data/
+*.joblib
+*.npz

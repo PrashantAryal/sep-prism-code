@@ -1,0 +1,11 @@
+# Frozen MOMENT-global encoder + Ridge experiments. Install a CUDA-compatible
+# PyTorch build appropriate for the target machine before installing this file.
+torch
+momentfm
+transformers
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+huggingface-hub

@@ -1,0 +1,9 @@
+# NuTime + Ridge experiment. Clone NuTime separately and also install the
+# package versions required by that checkout's own requirements file.
+torch
+timm
+numpy
+pandas
+scikit-learn
+scipy
+joblib
