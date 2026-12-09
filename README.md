@@ -39,12 +39,8 @@ Open and run the notebooks in numerical order with the `prashant_ts` kernel. Not
 
 The runners expect the processed SEP-PRISM data layout used at `/home/dmlab/Prashant/sep_prism_data`. The label column is `Future_OSEP_label`. The code reads the two final channels used in the report: proton flux and XRS-B, at five-minute cadence.
 
-## Foundation-model note
+## Optional foundation-model experiments
 
-The three frozen-encoder runners require their existing server environments:
+This repository also includes optional runners for frozen Mantis, MOMENT, and NuTime encoders.
 
-- Mantis: `~/Prashant/.venv_mantis`
-- MOMENT and NuTime: `~/miniconda3/envs/moment`
-- NuTime also requires a separately cloned NuTime repository and its `ckpt/checkpoint_bias9.pth` checkpoint. SEP-PRISM's small, project-specific adapter is included at `external_adapters/nutime/sep_prism_nutime_adapter.py`.
-
-The external NuTime source/checkpoint and pretrained Mantis/MOMENT files are intentionally not vendored into this repository. See the runbook and `environments/` for setup commands and package lists.
+The main conventional SEP-PRISM workflow does not require these dependencies. To reproduce the optional transfer-learning experiments, install the model-specific environments and obtain the pretrained model files described in `docs/RUNBOOK.md`.
