@@ -34,6 +34,10 @@ export SEP_DATA_ROOT=/home/dmlab/Prashant/sep_prism_data
 
 Open and run the notebooks in numerical order with the `prashant_ts` kernel. Notebook 05 deliberately has `RUN_FINAL_TEST = False`: change it to `True` only after development choices are frozen, then score the independent test set once. Details and command-line equivalents are in `docs/RUNBOOK.md`.
 
+## Data
+
+The data are not included in this repository. Download the processed **SEP-PRISM Data** release from [Zenodo (DOI: 10.5281/zenodo.21297634)](https://doi.org/10.5281/zenodo.21297634), then set `SEP_DATA_ROOT` to the local processed-data directory. See [data/README.md](data/README.md) for the expected setup.
+
 ## Data contract
 
 The runners expect the processed SEP-PRISM data layout used at `/home/dmlab/Prashant/sep_prism_data`. The label column is `Future_OSEP_label`. The code reads the two final channels used in the report: proton flux and XRS-B, at five-minute cadence.
