@@ -1,4 +1,4 @@
-# SEP-PRISM: interpretable raw time-series SEP forecasting
+# Interpretable Raw Time-Series Classification for SEP Prediction
 
 This folder contains the cleaned, reproducible code used for the final SEP-PRISM project. The task uses the preceding 24 hours of five-minute proton-flux and XRS-B observations to predict SEP occurrence in the following 24 hours.
 
