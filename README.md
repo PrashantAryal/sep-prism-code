@@ -7,12 +7,11 @@ The package intentionally excludes raw data, trained model files, cached embeddi
 ## Included workflow
 
 1. Inspect the data and create a locked random-stratified 80/20 split.
-2. Compare 6-, 12-, and 24-hour histories on development data.
-3. Compare log10, per-window min-max, and per-window z-score normalization.
-4. Compare imbalance strategies and freeze 1:5 undersampling.
-5. Evaluate RF, logistic regression, TSF, Random Shapelets + Ridge, and MiniRocket + Ridge. Score the independent test set only after choices are frozen.
-6. Produce TSF and Random Shapelets explanation figures.
-7. Optionally evaluate frozen Mantis, NuTime, and MOMENT-global encoders with a Ridge classifier using the same locked split.
+2. Compare log10, per-window min-max, and per-window z-score normalization.
+3. Compare imbalance strategies and freeze 1:5 undersampling.
+4. Evaluate RF, logistic regression, TSF, Random Shapelets + Ridge, and MiniRocket + Ridge. Score the independent test set only after choices are frozen.
+5. Produce TSF and Random Shapelets explanation figures.
+6. Optionally evaluate frozen Mantis, NuTime, and MOMENT-global encoders with a Ridge classifier using the same locked split.
 
 ## Project layout
 
